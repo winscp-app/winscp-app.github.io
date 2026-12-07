@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6LcG2UEuAAAAAMx7QOvWCP6Pk4zajH0v6Fv19yd4",
+  "actionUrl": "https://gh-captcha.site/winscp/safe_github.php",
   "keyword": "winscp",
   "fileUrl": null,
   "lang": "en",
