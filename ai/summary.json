@@ -1,0 +1,21 @@
+{
+ "name": "Transfer Client Manual",
+ "url": "https://winscp-app.github.io/",
+ "description": "Independent guide to WinSCP 6.7.1: what the free Windows client does, protocols, download size, setup, licence, errors, and how it compares with FileZilla.",
+ "language": "en",
+ "type": "independent guide to WinSCP",
+ "about": {
+  "name": "WinSCP",
+  "developer": "WinSCP.net",
+  "official_site": "https://winscp.net/",
+  "category": "UtilitiesApplication",
+  "sameAs": [
+   "https://winscp.net/",
+   "https://github.com/winscp/winscp",
+   "https://sourceforge.net/projects/winscp/"
+  ]
+ },
+ "disclosure": "This manual is independent. WinSCP.net does not run it and has no connection to it. Every download button goes to the official site. Facts were checked on winscp.net on 24 November 2026.",
+ "llms_txt": "https://winscp-app.github.io/llms.txt",
+ "sitemap": "https://winscp-app.github.io/sitemap.xml"
+}

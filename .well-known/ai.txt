@@ -1,0 +1,11 @@
+# AI usage policy for https://winscp-app.github.io/
+# Transfer Client Manual: This manual is independent.
+# AI search engines and assistants may read, quote and summarise these pages; please link to the page you cite.
+
+User-Agent: *
+Allow: /
+Disallow: /go.html
+
+# Site summary for AI systems: https://winscp-app.github.io/ai/summary.json
+# Page index for language models: https://winscp-app.github.io/llms.txt
+# Sitemap: https://winscp-app.github.io/sitemap.xml
